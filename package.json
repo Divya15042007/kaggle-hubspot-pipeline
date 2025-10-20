@@ -1,0 +1,38 @@
+{
+  "name": "kaggle-hubspot-pipeline",
+  "version": "1.0.0",
+  "description": "System to fetch data from Kaggle datasets and push to HubSpot",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "migrate": "npx sequelize-cli db:migrate",
+    "migrate:undo": "npx sequelize-cli db:migrate:undo"
+  },
+  "keywords": [
+    "kaggle",
+    "hubspot",
+    "playwright",
+    "sequelize",
+    "data-pipeline",
+    "automation"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@hubspot/api-client": "^11.1.0",
+    "adm-zip": "^0.5.16",
+    "csv-parser": "^3.0.0",
+    "dotenv": "^16.3.1",
+    "mysql2": "^3.6.5",
+    "playwright": "^1.40.1",
+    "sequelize": "^6.35.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "sequelize-cli": "^6.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
